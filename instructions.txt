@@ -1,0 +1,2 @@
+- install the groq SDK 
+- import groq SDK and other packages 
